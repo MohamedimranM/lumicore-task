@@ -59,7 +59,7 @@ const galleryItems = [
 ];
 
 // Map each item to its CSS grid position (desktop)
-const gridStyles = {
+const gridStyles: Record<string, string> = {
   "large-left": "col-start-1 col-end-2 row-start-1 row-end-3",
   "top-mid":    "col-start-2 col-end-3 row-start-1 row-end-2",
   "top-right":  "col-start-3 col-end-4 row-start-1 row-end-2",
@@ -116,7 +116,7 @@ export const GallerySection = () => {
                 alt={item.alt}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 onError={(e) => {
-                  e.target.style.display = "none";
+                  (e.target as HTMLImageElement).style.display = "none";
                 }}
               />
               {/* Placeholder when no image */}
@@ -149,7 +149,7 @@ export const GallerySection = () => {
                   alt={item.alt}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   onError={(e) => {
-                    e.target.style.display = "none";
+                    (e.target as HTMLImageElement).style.display = "none";
                   }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -169,7 +169,7 @@ export const GallerySection = () => {
                   alt={item.alt}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   onError={(e) => {
-                    e.target.style.display = "none";
+                    (e.target as HTMLImageElement).style.display = "none";
                   }}
                 />
               </div>
@@ -188,7 +188,7 @@ export const GallerySection = () => {
                   alt={item.alt}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   onError={(e) => {
-                    e.target.style.display = "none";
+                    (e.target as HTMLImageElement).style.display = "none";
                   }}
                 />
               </div>

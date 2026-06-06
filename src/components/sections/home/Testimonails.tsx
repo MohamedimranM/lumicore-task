@@ -52,9 +52,17 @@ const testimonials = [
     role: "Customer",
     avatar: "/images/avatar-james.jpg",
   },
-];
+] as const;
 
-function TestimonialCard({ item }) {
+interface Testimonial {
+  id: number;
+  text: string;
+  name: string;
+  role: string;
+  avatar: string;
+}
+
+function TestimonialCard({ item }: { item: Testimonial }) {
   return (
     <div
       className="flex flex-col justify-between rounded-2xl p-7 sm:p-8 h-full"
