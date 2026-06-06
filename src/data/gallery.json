@@ -1,0 +1,26 @@
+[
+  {
+    "image": "/images/gallery/kitchen.png",
+    "subimage": "/images/icons/kitchen-icon.png",
+    "title": "Kitchens",
+    "description": "Designed for daily use, built for long-term performance"
+  },
+  {
+    "image": "/images/gallery/wadrobe.png",
+    "subimage": "/images/icons/wadrobe-icon.png",
+    "title": "Wardrobes & Closets",
+    "description": "Structured storage that stays organized over time"
+  },
+  {
+    "image": "/images/gallery/wooden.png",
+    "subimage": "/images/icons/door-icon.png",
+    "title": "Wooden Doors",
+    "description": "Precise finishes that hold up with everyday use"
+  },
+  {
+    "image": "/images/gallery/swim.jpg",
+    "subimage": "/images/icons/swim-icon.png",
+    "title": "Premium Window Systems",
+    "description": "Sealed systems for better comfort and control."
+  }
+]
